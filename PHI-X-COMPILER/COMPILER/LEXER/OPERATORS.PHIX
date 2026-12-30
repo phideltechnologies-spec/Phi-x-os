@@ -1,0 +1,21 @@
+PHIX 1.0
+
+MODULE PHIX.COMPILER.LEXER.OPERATORS
+
+FUNCTION OPERATOR_IS_VALID(VALUE: STRING) -> BOOL {
+
+    RETURN VALUE == "+"
+        OR VALUE == "-"
+        OR VALUE == "*"
+        OR VALUE == "/"
+        OR VALUE == "="
+        OR VALUE == "=="
+        OR VALUE == "!="
+        OR VALUE == "<"
+        OR VALUE == ">"
+        OR VALUE == "<="
+        OR VALUE == ">="
+        OR VALUE == "->"
+}
+
+END MODULE

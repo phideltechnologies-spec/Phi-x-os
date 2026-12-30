@@ -1,0 +1,28 @@
+PHIX 1.0
+
+MODULE PHIX.COMPILER.LEXER.KEYWORDS
+
+FUNCTION IS_KEYWORD(VALUE: STRING) -> BOOL {
+
+    RETURN VALUE == "PHIX"
+        OR VALUE == "MODULE"
+        OR VALUE == "END"
+        OR VALUE == "IMPORT"
+        OR VALUE == "FUNCTION"
+        OR VALUE == "RETURN"
+        OR VALUE == "LET"
+        OR VALUE == "CONST"
+        OR VALUE == "IF"
+        OR VALUE == "ELSE"
+        OR VALUE == "WHILE"
+        OR VALUE == "FOR"
+        OR VALUE == "BREAK"
+        OR VALUE == "CONTINUE"
+        OR VALUE == "TRUE"
+        OR VALUE == "FALSE"
+        OR VALUE == "AND"
+        OR VALUE == "OR"
+        OR VALUE == "NOT"
+}
+
+END MODULE
